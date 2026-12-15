@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <path d="M100 295 C 88 220, 118 140, 98 20" fill="none" stroke="#777052" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(97.2 263.1) rotate(-32) scale(1.35)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#A3A77B" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(97.5 234.9) scale(-1 1) rotate(-32) scale(1.23)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#6E7544" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(99.5 205.4) rotate(-32) scale(1.11)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#D5D9C1" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(102.0 174.4) scale(-1 1) rotate(-32) scale(0.99)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#A3A77B" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(104.2 141.4) rotate(-32) scale(0.87)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#6E7544" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(105.1 106.1) scale(-1 1) rotate(-32) scale(0.75)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#D5D9C1" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(103.7 68.1) rotate(-32) scale(0.63)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#A3A77B" stroke="#777052" stroke-width="1"/><path d="M2 -1 C 15 -8, 28 -12, 42 -18" stroke="#F8F4E9" stroke-width="1" fill="none"/></g>
+  <g transform="translate(98 22) rotate(-88) scale(0.8)"><path d="M0 0 C 6 -16, 26 -24, 46 -20 C 42 -2, 22 10, 0 0 Z" fill="#6E7544"/></g>
+</svg>
