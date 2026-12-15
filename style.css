@@ -1,14 +1,3 @@
-/* =====================================================
-   BottleBloom - style.css
-   Rebuilt using only the topics in the HTML and CSS
-   study guides (selectors, colors, text, backgrounds,
-   box model, hover/transition, box-shadow, display).
-   Fonts: Cormorant Garamond (headings) and Jost (body)
-   from Google Fonts. Georgia and Arial are the backups.
-   ===================================================== */
-
-
-/* ---------- 1. BASICS ---------- */
 * {
   box-sizing: border-box;
 }
@@ -76,7 +65,7 @@ section {
 }
 
 
-/* ---------- 2. HEADER AND NAVIGATION ---------- */
+
 header {
   padding: 16px 10px;
   text-align: center;
@@ -116,7 +105,7 @@ header {
 }
 
 
-/* ---------- 3. HERO AND BUTTONS ---------- */
+
 .hero {
   min-height: 420px;
   padding: 70px 20px;
@@ -165,7 +154,6 @@ header {
 }
 
 
-/* ---------- 4. TITLES, CARDS AND PANELS ---------- */
 .section-title {
   text-align: center;
 }
@@ -207,7 +195,6 @@ header {
 }
 
 
-/* ---------- 5. PRODUCT CARDS (4 in a row) ---------- */
 .product-card {
   display: inline-block;
   width: 22%;
@@ -254,7 +241,6 @@ header {
 }
 
 
-/* ---------- 6. HOME PAGE BANDS ---------- */
 .impact-band {
   padding: 28px 10px 14px 10px;
   text-align: center;
@@ -330,7 +316,6 @@ header {
 }
 
 
-/* ---------- 7. GALLERY ---------- */
 .gallery-item {
   display: inline-block;
   width: 22%;
@@ -357,7 +342,6 @@ header {
 }
 
 
-/* ---------- 8. TABLE ---------- */
 table {
   width: 100%;
 }
@@ -381,7 +365,6 @@ td {
 }
 
 
-/* ---------- 9. FOOTER ---------- */
 footer {
   padding: 30px 20px 14px 20px;
   text-align: center;
@@ -420,9 +403,7 @@ footer {
 }
 
 
-/* ---------- 10. RESPONSIVE (tablet and phone) ---------- */
 
-/* Small laptops and tablets: products go 2 in a row */
 @media (max-width: 1200px) {
   .product-card {
     width: 45%;
@@ -438,7 +419,7 @@ footer {
   }
 }
 
-/* Tablets: gallery goes 2 in a row */
+
 @media (max-width: 900px) {
   .gallery-item {
     width: 45%;
@@ -446,7 +427,6 @@ footer {
   }
 }
 
-/* Large phones: hero text box goes over the whole banner */
 @media (max-width: 700px) {
   h1 {
     font-size: 36px;
@@ -468,7 +448,6 @@ footer {
   }
 }
 
-/* Phones: everything stacks in one column */
 @media (max-width: 600px) {
   body {
     font-size: 16px;
