@@ -1,12 +1,7 @@
+
 /* =====================================================
    BottleBloom - style.css
-   Rebuilt using only the topics in the HTML and CSS
-   study guides (selectors, colors, text, backgrounds,
-   box model, hover/transition, box-shadow, display).
-   Fonts: Cormorant Garamond (headings) and Jost (body)
-   from Google Fonts. Georgia and Arial are the backups.
    ===================================================== */
-
 
 /* ---------- 1. BASICS ---------- */
 * {
@@ -75,7 +70,6 @@ section {
   margin: 0 auto;
 }
 
-
 /* ---------- 2. HEADER AND NAVIGATION ---------- */
 header {
   padding: 16px 10px;
@@ -115,12 +109,11 @@ header {
   background-color: #F1E9D3;
 }
 
-
 /* ---------- 3. HERO AND BUTTONS ---------- */
 .hero {
   min-height: 420px;
   padding: 70px 20px;
-  background-image: url('images/hero-banner.jpg');
+  background-image: url('hero-banner.jpg');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -164,7 +157,6 @@ header {
   outline: 3px solid #F1E9D3;
 }
 
-
 /* ---------- 4. TITLES, CARDS AND PANELS ---------- */
 .section-title {
   text-align: center;
@@ -206,8 +198,7 @@ header {
   border-radius: 8px;
 }
 
-
-/* ---------- 5. PRODUCT CARDS (4 in a row) ---------- */
+/* ---------- 5. PRODUCT CARDS ---------- */
 .product-card {
   display: inline-block;
   width: 22%;
@@ -252,7 +243,6 @@ header {
   background-color: #D5D9C1;
   border-radius: 20px;
 }
-
 
 /* ---------- 6. HOME PAGE BANDS ---------- */
 .impact-band {
@@ -329,7 +319,6 @@ header {
   font-weight: 600;
 }
 
-
 /* ---------- 7. GALLERY ---------- */
 .gallery-item {
   display: inline-block;
@@ -356,7 +345,6 @@ header {
   font-weight: 500;
 }
 
-
 /* ---------- 8. TABLE ---------- */
 table {
   width: 100%;
@@ -379,7 +367,6 @@ td {
   padding: 12px;
   background-color: #F8F4E9;
 }
-
 
 /* ---------- 9. FOOTER ---------- */
 footer {
@@ -419,10 +406,7 @@ footer {
   font-size: 15px;
 }
 
-
-/* ---------- 10. RESPONSIVE (tablet and phone) ---------- */
-
-/* Small laptops and tablets: products go 2 in a row */
+/* ---------- 10. RESPONSIVE ---------- */
 @media (max-width: 1200px) {
   .product-card {
     width: 45%;
@@ -438,7 +422,6 @@ footer {
   }
 }
 
-/* Tablets: gallery goes 2 in a row */
 @media (max-width: 900px) {
   .gallery-item {
     width: 45%;
@@ -446,7 +429,6 @@ footer {
   }
 }
 
-/* Large phones: hero text box goes over the whole banner */
 @media (max-width: 700px) {
   h1 {
     font-size: 36px;
@@ -468,7 +450,6 @@ footer {
   }
 }
 
-/* Phones: everything stacks in one column */
 @media (max-width: 600px) {
   body {
     font-size: 16px;
@@ -482,19 +463,12 @@ footer {
     width: 96%;
   }
 
-  .product-text {
-    height: auto;
-  }
-
+  .product-text,
   .product-top {
     height: auto;
   }
 
-  .impact-item {
-    width: 96%;
-    margin: 0 2% 14px 2%;
-  }
-
+  .impact-item,
   .step-item {
     width: 96%;
     margin: 0 2% 14px 2%;
@@ -504,10 +478,7 @@ footer {
     width: 100%;
   }
 
-  .panel {
-    padding: 18px;
-  }
-
+  .panel,
   .card {
     padding: 18px;
   }
